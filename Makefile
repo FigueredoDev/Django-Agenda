@@ -2,7 +2,7 @@
 
 install:
 	@pip install pipenv
-	@pipenv install --python 3.10
+	@pipenv install --python 3.12
 
 run:
 	@python manage.py runserver
